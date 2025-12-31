@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mateus Cursos Online</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">LEO</div>
+
+    <div class="search">
+        <input type="text" placeholder="Pesquisar cursos...">
+    </div>
+
+    <div class="user">
+        <img src="https://via.placeholder.com/40" alt="Usuário">
+        <span>John Doe</span>
+    </div>
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+    <div class="banner-content">
+        <h1>Lorem Ipsum</h1>
+        <p>
+            Aenean lacinia bibendum nulla sed consectetur.
+            Cum sociis natoque penatibus et magnis dis parturient.
+        </p>
+        <button>VER CURSO</button>
+    </div>
+</section>
+
+<!-- CURSOS -->
+<section class="courses">
+    <h2>Meus Cursos</h2>
+
+    <div class="course-grid">
+        <!-- CARD -->
+        <div class="course-card">
+            <img src="https://via.placeholder.com/300x180" alt="">
+            <h3>Pellentesque Malesuada</h3>
+            <p>Curabitur blandit tempus porttitor.</p>
+            <button>VER CURSO</button>
+        </div>
+
+        <div class="course-card">
+            <span class="badge">NOVO</span>
+            <img src="https://via.placeholder.com/300x180" alt="">
+            <h3>Pellentesque Malesuada</h3>
+            <p>Curabitur blandit tempus porttitor.</p>
+            <button>VER CURSO</button>
+        </div>
+
+        <div class="course-card">
+            <img src="https://via.placeholder.com/300x180" alt="">
+            <h3>Pellentesque Malesuada</h3>
+            <p>Curabitur blandit tempus porttitor.</p>
+            <button>VER CURSO</button>
+        </div>
+
+        <div class="course-card add-course">
+            <div>
+                <strong>+</strong>
+                <p>Adicionar Curso</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div>
+        <strong>LEO</strong>
+        <p>Maecenas faucibus mollis interdum.</p>
+    </div>
+
+    <div>
+        <strong>Contato</strong>
+        <p>(21) 98765-3434</p>
+        <p>contato@leolearning.com</p>
+    </div>
+
+    <div>
+        <strong>Redes Sociais</strong>
+        <p>Twitter | YouTube | Pinterest</p>
+    </div>
+</footer>
+
+</body>
+</html>
